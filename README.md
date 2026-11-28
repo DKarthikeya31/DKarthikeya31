@@ -2,7 +2,7 @@
 # Dasari Karthikeya
 
 ## 🔧 Technologies 
-- Languages: C, Java, Python, Cpp, Rust
+- Languages: C, Java, Python, Cpp, Rust, Go
 - System Scaling Tools : Redis, K8s
 - Frameworks: Gin, SpringBoot, Flask, DJango
 - API's: RESTFUL api, GraphQL, grpc
