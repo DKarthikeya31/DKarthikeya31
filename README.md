@@ -1,22 +1,13 @@
+# Hey there, I'm Karthikeya Dasari. 👋
 
-# Karthikeya Dasari
+I'm a Computer Science and Engineering student at Parul University, focused on Backend Engineering, Distributed Systems, and Scalable Software Development.
 
-Computer Science and Engineering student at Parul University, interested in Backend Engineering, Distributed Systems, and Scalable Software Development.
+My technical interests include designing reliable backend systems, developing distributed architectures, and building software solutions that address real-world problems. I also have a strong foundation in Data Structures, Algorithms, and Competitive Programming.
 
-### Areas of Interest
-- Backend Engineering
-- Distributed Systems & System Design
-- Scalable Software Architecture
-- AI Engineering and LLM Applications
+Currently working on backend projects while exploring Go, Rust, System Design, Retrieval-Augmented Generation (RAG), and AI Agents.
 
-### Projects & Current Work
-- Building backend applications and scalable software systems.
-- Exploring distributed systems and system design through practical projects.
-- Developing applications using Go and Rust.
-- Working on RAG and AI Agent-based applications.
+🏆 **Competitive Programming:** LeetCode Knight | CodeChef 5★ | Codeforces Expert | 5,000+ DSA & CP problems solved.
 
-### Achievements
-- LeetCode Knight - 1979
-- CodeChef 5★ - 2047
-- Codeforces Expert - 1792
-- Solved 5,000+ DSA and Competitive Programming problems.
+- 📧 Email: [dsrkarthikeya20052006@gmail.com](mailto:dsrkarthikeya20052006@gmail.com)
+- 💻 GitHub: [@DKarthikeya31](https://github.com/DKarthikeya31)
+- 🔗 LinkedIn: [Karthikeya Dasari](https://www.linkedin.com/in/karthikeya-dasari-466a0a303/)
