@@ -6,8 +6,6 @@ My technical interests include designing reliable backend systems, developing di
 
 Currently working on backend projects while exploring Go, Rust, System Design, Retrieval-Augmented Generation (RAG), and AI Agents.
 
-🏆 **Competitive Programming:** LeetCode Knight | CodeChef 5★ | Codeforces Expert | 5,000+ DSA & CP problems solved.
-
 - 📧 Email: [dsrkarthikeya20052006@gmail.com](mailto:dsrkarthikeya20052006@gmail.com)
 - 💻 GitHub: [@DKarthikeya31](https://github.com/DKarthikeya31)
 - 🔗 LinkedIn: [Karthikeya Dasari](https://www.linkedin.com/in/karthikeya-dasari-466a0a303/)
