@@ -1,4 +1,4 @@
-# Hey there, I'm Karthikeya Dasari. 👋
+# Hey there, I'm Dasari Karthikeya. 👋
 
 I'm a Computer Science and Engineering student at Parul University, focused on Backend Engineering, Distributed Systems, and Scalable Software Development.
 
